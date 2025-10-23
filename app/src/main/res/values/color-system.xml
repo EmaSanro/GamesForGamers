@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="secondaryColor">@color/lightblue</color>
+    <color name="primaryColorText">@color/white</color>
+    <color name="secondaryColorText">@color/black_green</color>
+    <color name="primaryColor">@color/lightgreen</color>
+    <color name="colorAppName">@color/white</color>
+    <color name="backgroundColorMain">@color/lightgrey</color>
+    <color name="accentColor">@color/orange</color>
+    <color name="background_color_card">@color/black</color>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GamesForGamers</string>
+    <string name="title_main">This is a main title for this app</string>
+    <string name="search_hint">Search games...</string>
+    <string name="welcome">Welcome to</string>
+    <string name="description">In this app, you will find a huge catalog of all the available video games, information about them, what platforms they are available on, and more.</string>
+    <string name="listgames">--Game List--</string>
+    <string name="filterBtn">Filters</string>
+    <string name="filter_option_title">Filter Options</string>
+    <string name="order_option_title">Order Options</string>
+    <string name="btn_order_name">Name</string>
+    <string name="btn_order_released">Released</string>
+    <string name="error_title">An error ocurred. Please try again</string>
+    <string name="retry_btn">Retry</string>
+</resources>

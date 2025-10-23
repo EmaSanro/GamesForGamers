@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GamesForGamers</string>
+    <string name="title_main">Este es el titulo principal de la app</string>
+    <string name="search_hint">Buscar juegos...</string>
+    <string name="welcome">Bienvenido a</string>
+    <string name="description">En esta aplicación encontrarás un enorme catálogo de todos los videojuegos disponibles, información sobre ellos, en qué plataformas están disponibles y mucho más.</string>
+    <string name="listgames">--Lista de juegos--</string>
+    <string name="filterBtn">Filtros</string>
+    <string name="filter_option_title">Opciones de filtrado</string>
+    <string name="order_option_title">Opciones de ordenamiento</string>
+    <string name="btn_order_name">Nombre</string>
+    <string name="btn_order_released">Released</string>
+    <string name="error_title">Ha ocurrido un error. Intentalo de nuevo</string>
+    <string name="retry_btn">Reintentar</string>
+</resources>
